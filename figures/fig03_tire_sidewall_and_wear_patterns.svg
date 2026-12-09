@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="415" viewBox="0 0 720 415" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 10.5px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10px; fill: #0f172a; }
+      .sm { font-size: 9.5px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="415" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="20" y="28" class="title">Reading a Tire Sidewall &amp; Diagnosing Tread Wear Patterns</text>
+  <text x="20" y="45" class="subtitle">Always inflate to the driver door-jamb placard cold PSI (never max sidewall PSI); replace at 4/32 in wet / 2/32 in legal min.</text>
+  <rect x="20" y="58" width="680" height="142" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="34" y="78" class="sub">1. Sidewall Code &amp; DOT Age Decoder</text>
+  <rect x="40" y="90" width="68" height="34" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="74.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#2563eb">225</text>
+  <text x="74.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Width</text>
+  <text x="74.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">225 mm</text>
+  <text x="121.0" y="113" class="mono" font-size="16" font-weight="700" text-anchor="middle" fill="#475569">/</text>
+  <rect x="134" y="90" width="62" height="34" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="165.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#16a34a">45</text>
+  <text x="165.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Aspect Ratio</text>
+  <text x="165.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">45% of 225</text>
+  <text x="165.0" y="165.0" class="sm" text-anchor="middle" fill="#0f172a">(101.3 mm)</text>
+  <rect x="200" y="90" width="38" height="34" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="219.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#475569">R</text>
+  <text x="219.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Radial</text>
+  <text x="219.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">Ply</text>
+  <rect x="242" y="90" width="54" height="34" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="269.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#7c3aed">17</text>
+  <text x="269.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Rim Diam.</text>
+  <text x="269.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">17 inches</text>
+  <rect x="306" y="90" width="54" height="34" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="333.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#d97706">91</text>
+  <text x="333.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Load Index</text>
+  <text x="333.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">1,356 lb/tire</text>
+  <rect x="364" y="90" width="44" height="34" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="386.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#dc2626">W</text>
+  <text x="386.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Speed</text>
+  <text x="386.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">168 mph</text>
+  <rect x="434" y="90" width="118" height="34" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="493.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#475569">DOT XXXX</text>
+  <text x="493.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Plant &amp;</text>
+  <text x="493.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">Batch</text>
+  <rect x="558" y="90" width="122" height="34" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="619.0" y="112" class="mono" font-size="14" font-weight="700" text-anchor="middle" fill="#dc2626">1425</text>
+  <text x="619.0" y="140.0" class="sm" text-anchor="middle" fill="#0f172a">Build Date:</text>
+  <text x="619.0" y="152.5" class="sm" text-anchor="middle" fill="#0f172a">Week 14,</text>
+  <text x="619.0" y="165.0" class="sm" text-anchor="middle" fill="#0f172a">2025</text>
+  <text x="34" y="190" class="sm" fill="#dc2626" font-weight="700">Age rule: Inspect closely after 6 years; replace at 10 years max regardless of remaining tread depth.</text>
+  <text x="20" y="222" class="sub">2. Four Classic Tread Wear Patterns (Cross-Section View)</text>
+  <rect x="20" y="232" width="160" height="168" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+  <rect x="20" y="232" width="160" height="22" rx="6" fill="#d97706"/>
+  <rect x="20" y="249" width="160" height="5" fill="#d97706"/>
+  <text x="100.0" y="247" class="hdr" text-anchor="middle">Center Wear</text>
+  <rect x="42" y="288" width="116" height="22" rx="4" fill="#334155"/>
+  <rect x="47" y="270" width="18" height="18" rx="2" fill="#1e293b"/>
+  <rect x="69" y="276" width="18" height="12" rx="2" fill="#1e293b"/>
+  <rect x="91" y="282" width="18" height="6" rx="2" fill="#d97706"/>
+  <rect x="113" y="276" width="18" height="12" rx="2" fill="#1e293b"/>
+  <rect x="135" y="270" width="18" height="18" rx="2" fill="#1e293b"/>
+  <line x1="36" y1="270" x2="164" y2="270" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="100.0" y="330" class="lbl" text-anchor="middle" fill="#d97706">Cause: Overinflated</text>
+  <text x="100.0" y="347.0" class="sm" text-anchor="middle" fill="#0f172a">Too much PSI bulges</text>
+  <text x="100.0" y="360.5" class="sm" text-anchor="middle" fill="#0f172a">center onto road.</text>
+  <text x="100.0" y="374.0" class="sm" text-anchor="middle" fill="#0f172a">Fix: Set door-jamb PSI.</text>
+  <rect x="193" y="232" width="160" height="168" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="193" y="232" width="160" height="22" rx="6" fill="#dc2626"/>
+  <rect x="193" y="249" width="160" height="5" fill="#dc2626"/>
+  <text x="273.0" y="247" class="hdr" text-anchor="middle">Both Outer Edges</text>
+  <rect x="215" y="288" width="116" height="22" rx="4" fill="#334155"/>
+  <rect x="220" y="282" width="18" height="6" rx="2" fill="#dc2626"/>
+  <rect x="242" y="274" width="18" height="14" rx="2" fill="#1e293b"/>
+  <rect x="264" y="270" width="18" height="18" rx="2" fill="#1e293b"/>
+  <rect x="286" y="274" width="18" height="14" rx="2" fill="#1e293b"/>
+  <rect x="308" y="282" width="18" height="6" rx="2" fill="#dc2626"/>
+  <line x1="209" y1="270" x2="337" y2="270" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="273.0" y="330" class="lbl" text-anchor="middle" fill="#dc2626">Cause: Underinflated</text>
+  <text x="273.0" y="347.0" class="sm" text-anchor="middle" fill="#0f172a">Low PSI flexes shoulders</text>
+  <text x="273.0" y="360.5" class="sm" text-anchor="middle" fill="#0f172a">&amp; overheats sidewall.</text>
+  <text x="273.0" y="374.0" class="sm" text-anchor="middle" fill="#0f172a">Fix: Inflate &amp; check leak.</text>
+  <rect x="366" y="232" width="160" height="168" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="366" y="232" width="160" height="22" rx="6" fill="#2563eb"/>
+  <rect x="366" y="249" width="160" height="5" fill="#2563eb"/>
+  <text x="446.0" y="247" class="hdr" text-anchor="middle">One Edge Only</text>
+  <rect x="388" y="288" width="116" height="22" rx="4" fill="#334155"/>
+  <rect x="393" y="283" width="18" height="5" rx="2" fill="#2563eb"/>
+  <rect x="415" y="279" width="18" height="9" rx="2" fill="#2563eb"/>
+  <rect x="437" y="275" width="18" height="13" rx="2" fill="#1e293b"/>
+  <rect x="459" y="272" width="18" height="16" rx="2" fill="#1e293b"/>
+  <rect x="481" y="269" width="18" height="19" rx="2" fill="#1e293b"/>
+  <line x1="382" y1="270" x2="510" y2="270" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="446.0" y="330" class="lbl" text-anchor="middle" fill="#2563eb">Cause: Bad Alignment</text>
+  <text x="446.0" y="347.0" class="sm" text-anchor="middle" fill="#0f172a">Camber or toe out of</text>
+  <text x="446.0" y="360.5" class="sm" text-anchor="middle" fill="#0f172a">spec drags one shoulder.</text>
+  <text x="446.0" y="374.0" class="sm" text-anchor="middle" fill="#0f172a">Fix: 4-wheel alignment.</text>
+  <rect x="539" y="232" width="160" height="168" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <rect x="539" y="232" width="160" height="22" rx="6" fill="#7c3aed"/>
+  <rect x="539" y="249" width="160" height="5" fill="#7c3aed"/>
+  <text x="619.0" y="247" class="hdr" text-anchor="middle">Cupping / Scallops</text>
+  <rect x="561" y="288" width="116" height="22" rx="4" fill="#334155"/>
+  <rect x="566" y="271" width="18" height="17" rx="2" fill="#1e293b"/>
+  <rect x="588" y="281" width="18" height="7" rx="2" fill="#7c3aed"/>
+  <rect x="610" y="271" width="18" height="17" rx="2" fill="#1e293b"/>
+  <rect x="632" y="281" width="18" height="7" rx="2" fill="#7c3aed"/>
+  <rect x="654" y="271" width="18" height="17" rx="2" fill="#1e293b"/>
+  <line x1="555" y1="270" x2="683" y2="270" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="619.0" y="330" class="lbl" text-anchor="middle" fill="#7c3aed">Cause: Worn Shocks</text>
+  <text x="619.0" y="347.0" class="sm" text-anchor="middle" fill="#0f172a">Tire bounces on road</text>
+  <text x="619.0" y="360.5" class="sm" text-anchor="middle" fill="#0f172a">leaving wavy dips.</text>
+  <text x="619.0" y="374.0" class="sm" text-anchor="middle" fill="#0f172a">Fix: Inspect suspension.</text>
+</svg>

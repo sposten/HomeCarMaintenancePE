@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 10.5px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10px; fill: #0f172a; }
+      .sm { font-size: 9.5px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="400" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="20" y="28" class="title">The "Pro Enough" DIY vs. Call-a-Pro Risk Matrix</text>
+  <text x="20" y="45" class="subtitle">Before grabbing a wrench, classify the job by failure consequence: nuisance, costly damage, or life-safety hazard.</text>
+  <rect x="20" y="62" width="218" height="260" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="20" y="62" width="218" height="24" rx="6" fill="#16a34a"/>
+  <rect x="20" y="81" width="218" height="5" fill="#16a34a"/>
+  <text x="30" y="78" class="hdr">GREEN: Safe Beginner DIY</text>
+  <text x="30" y="102.0" class="body" text-anchor="start">Low consequence if done</text>
+  <text x="30" y="116.5" class="body" text-anchor="start">slowly; huge savings:</text>
+  <text x="30" y="131.0" class="body" text-anchor="start"></text>
+  <text x="30" y="145.5" class="body" text-anchor="start">- Swap HVAC air filters</text>
+  <text x="30" y="160.0" class="body" text-anchor="start">- Rebuild running toilet</text>
+  <text x="30" y="174.5" class="body" text-anchor="start">- Clean sink P-trap / auger</text>
+  <text x="30" y="189.0" class="body" text-anchor="start">- Replace faucet aerator</text>
+  <text x="30" y="203.5" class="body" text-anchor="start">- Test/replace smoke &amp; CO</text>
+  <text x="30" y="218.0" class="body" text-anchor="start">- Check tire PSI &amp; tread</text>
+  <text x="30" y="232.5" class="body" text-anchor="start">- Change wipers &amp; filters</text>
+  <text x="30" y="247.0" class="body" text-anchor="start">- Read OBD-II fault codes</text>
+  <text x="30" y="261.5" class="body" text-anchor="start">- Oil change (w/ jack stands)</text>
+  <text x="30" y="276.0" class="body" text-anchor="start">- Swap 12V battery / jump</text>
+  <rect x="251" y="62" width="218" height="260" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="251" y="62" width="218" height="24" rx="6" fill="#d97706"/>
+  <rect x="251" y="81" width="218" height="5" fill="#d97706"/>
+  <text x="261" y="78" class="hdr">AMBER: Research &amp; Verify</text>
+  <text x="261" y="102.0" class="body" text-anchor="start">Doable once confident, ONLY</text>
+  <text x="261" y="116.5" class="body" text-anchor="start">with right tools &amp; safety:</text>
+  <text x="261" y="131.0" class="body" text-anchor="start"></text>
+  <text x="261" y="145.5" class="body" text-anchor="start">- Like-for-like GFCI / switch</text>
+  <text x="261" y="160.0" class="body" text-anchor="start">  (MUST do Live-Dead-Live!)</text>
+  <text x="261" y="174.5" class="body" text-anchor="start">- Replace light fixture</text>
+  <text x="261" y="189.0" class="body" text-anchor="start">- Flush tank water heater</text>
+  <text x="261" y="203.5" class="body" text-anchor="start">- Replace faucet cartridge</text>
+  <text x="261" y="218.0" class="body" text-anchor="start">- Clean rigid dryer vent</text>
+  <text x="261" y="232.5" class="body" text-anchor="start">- Brake pad/rotor swap</text>
+  <text x="261" y="247.0" class="body" text-anchor="start">  (verified torque &amp; bedding)</text>
+  <text x="261" y="261.5" class="body" text-anchor="start">- Rotate tires w/ torque</text>
+  <text x="261" y="276.0" class="body" text-anchor="start">  wrench &amp; EV jack pucks</text>
+  <rect x="482" y="62" width="218" height="260" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="482" y="62" width="218" height="24" rx="6" fill="#dc2626"/>
+  <rect x="482" y="81" width="218" height="5" fill="#dc2626"/>
+  <text x="492" y="78" class="hdr">RED: Hard Stop (PRO ONLY)</text>
+  <text x="492" y="102.0" class="body" text-anchor="start">Life-safety, code, or high-</text>
+  <text x="492" y="116.5" class="body" text-anchor="start">energy hazards. NEVER DIY:</text>
+  <text x="492" y="131.0" class="body" text-anchor="start"></text>
+  <text x="492" y="145.5" class="body" text-anchor="start">- Main breaker panel guts</text>
+  <text x="492" y="160.0" class="body" text-anchor="start">- New circuits / subpanels</text>
+  <text x="492" y="174.5" class="body" text-anchor="start">- Aluminum / knob-&amp;-tube</text>
+  <text x="492" y="189.0" class="body" text-anchor="start">- Natural gas pipes/leaks</text>
+  <text x="492" y="203.5" class="body" text-anchor="start">  (EVACUATE -&gt; call 911!)</text>
+  <text x="492" y="218.0" class="body" text-anchor="start">- HVAC refrigerant (EPA 608)</text>
+  <text x="492" y="232.5" class="body" text-anchor="start">- Structural load walls</text>
+  <text x="492" y="247.0" class="body" text-anchor="start">- EV ORANGE HV cables</text>
+  <text x="492" y="261.5" class="body" text-anchor="start">  (400V-800V DC = lethal)</text>
+  <text x="492" y="276.0" class="body" text-anchor="start">- Steering / airbag repairs</text>
+  <rect x="20" y="334" width="680" height="50" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="360" y="353.0" class="body" text-anchor="middle" fill="#0f172a" font-weight="700">The Golden Rule: If a mistake could cause electrocution, fire, gas explosion, carbon monoxide poisoning,</text>
+  <text x="360" y="368.5" class="body" text-anchor="middle" fill="#0f172a" font-weight="700">hidden water rot, or loss of vehicle control at 70 mph -- stop, stabilize safely, and hire a licensed pro.</text>
+</svg>
