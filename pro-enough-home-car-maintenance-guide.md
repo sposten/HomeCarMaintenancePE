@@ -23,7 +23,7 @@ This guide gives you the mental models, starter tools, safety boundaries, and st
 
 Every homeowner and car owner eventually meets the same brutal multiplier: a \$15 preventive task ignored for three years has a habit of turning into a \$1,500 emergency on a holiday weekend. A \$12 rubber toilet flapper that leaks silently can waste thousands of gallons of water over a few months. A \$15 furnace filter choked with dust can overheat a blower motor or freeze an air-conditioning evaporator coil into a solid block of ice. Skipping \$40 synthetic oil changes turns a 200,000-mile engine into an expensive lawn ornament long before you finish paying off the car loan.
 
-If you have read *The "Pro Enough" Guide to Personal Finance* or *The "Pro Enough" Guide to Being a First-Time Home Buyer*, you already know that housing and transportation sit at the very top of most household budgets. Preventive maintenance is the highest-return "investment" hiding inside those two line items. It protects three things simultaneously: your safety, your cash flow, and your resale value.
+If you have read *The "Pro Enough" Guide to Personal Finance & Wealth Building* or *The "Pro Enough" First-Time Home Buyer's Guide*, you already know that housing and transportation sit at the very top of most household budgets. Preventive maintenance is the highest-return "investment" hiding inside those two line items. It protects three things simultaneously: your safety, your cash flow, and your resale value.
 
 A quick 90-second history explains why today's maintenance looks different from your grandparents' playbook. In the 1960s and 1970s, car owners adjusted mechanical carburetors, filed distributor points, and changed conventional motor oil every 3,000 miles because metallurgy, fuel metering, and oil chemistry were relatively crude. Today's engines run computer-controlled fuel injection, multi-layer full-synthetic oils, iridium spark plugs that last 100,000 miles, and onboard diagnostics (OBD-II) that tell you which cylinder misfired—while modern EVs eliminate spark plugs, engine oil, and exhaust pipes altogether. Meanwhile, homes shifted from galvanized steel pipes and screw-in fuse boxes to flexible PEX plumbing, Arc-Fault and Ground-Fault Circuit Interrupters (AFCIs and GFCIs), high-efficiency condensing furnaces, and sealed-battery 10-year smoke alarms.
 
@@ -269,7 +269,7 @@ $$P_{\text{total}} = 1{,}500 + 1{,}200 = 2{,}700\text{ W}$$
 
 $$I = \frac{2{,}700\text{ W}}{120\text{ V}} = 22.5\text{ A}$$
 
-At **22.5 A**—150% of the 15A breaker's rating—the thermal strip inside the breaker heats up and snaps OFF within seconds to keep the wire inside your wall from overheating. Even running a single 1,500 W space heater continuously sits right on top of a 15A circuit's 1,440 W continuous ceiling, which is why portable heaters should *never* be plugged into cheap power strips or extension cords and should run on the lower setting if sharing a 15A circuit with lights or computers.
+At **22.5 A**—150% of the 15A breaker's rating—the thermal strip inside the breaker heats up and snaps OFF—typically within a minute or so—to keep the wire inside your wall from overheating. Even running a single 1,500 W space heater continuously slightly exceeds a 15A circuit's 1,440 W continuous ceiling, which is why portable heaters should *never* be plugged into cheap power strips or extension cords and should run on the lower setting if sharing a 15A circuit with lights or computers.
 
 #### GFCI vs. AFCI: Shock Protection vs. Fire Protection
 
@@ -564,7 +564,7 @@ Pop the hood of a gasoline car and you are staring at one of the most ingenious�
 
 #### The 4-Stroke Otto Cycle ("Suck, Squeeze, Bang, Blow")
 
-Nearly every gasoline car on the road runs on the **four-stroke Otto cycle**, patented by Nikolaus Otto in 1876. Each cylinder houses a tight-fitting metal **piston** linked by a **connecting rod** to a spinning **crankshaft** (just like your knee and shin pushing a bicycle pedal around in a circle). Overhead, a spinning **camshaft** opens and closes precision **intake and exhaust valves** in exact choreography with the piston:
+Nearly every gasoline car on the road runs on the **four-stroke Otto cycle**, built by Nikolaus Otto in 1876 and patented in 1877. Each cylinder houses a tight-fitting metal **piston** linked by a **connecting rod** to a spinning **crankshaft** (just like your knee and shin pushing a bicycle pedal around in a circle). Overhead, a spinning **camshaft** opens and closes precision **intake and exhaust valves** in exact choreography with the piston:
 
 1. **Intake ("Suck"):** The intake valve opens while the piston moves downward, pulling in a finely misted charge of outside air and gasoline. Your engine's computer (ECU) constantly adjusts fuel injectors to hold near the **stoichiometric air-fuel ratio of 14.7:1**—14.7 parts air to 1 part gasoline by mass—so combustion burns cleanly and completely.
 2. **Compression ("Squeeze"):** Both valves slam shut and the piston shoots upward, squeezing that trapped air-fuel cloud to roughly **1/10th to 1/13th** of its original volume (a 10:1 to 13:1 compression ratio). Compressing the gas heats it up and packs the fuel molecules shoulder-to-shoulder so they burn violently and efficiently.
@@ -760,8 +760,8 @@ Before unpacking the last kitchen boxes, Maya spends two Saturday hours building
 #### Auditing Two Circuits Against the NEC 80% Rule
 
 With her new directory in hand, Maya runs two quick NEC 80% checks (verified in `code/maintenance_calc.py`):
-- **Kitchen Countertop Circuit (20A / 120V → 2,400 W peak, 1,920 W continuous):** Running her `1,200 W` microwave, `900 W` toaster, and `150 W` coffee warmer together draws **2,250 W (18.75 A)**—fine for two minutes of toast, though already above the 1,920 W continuous ceiling. Adding a `1,000 W` electric kettle on that same circuit spikes load to **3,250 W (27.08 A)** and immediately trips the 20A breaker. Solution: move the kettle across the counter onto the second dedicated 20A kitchen circuit she just identified on her map.
-- **Garage Circuit (15A / 120V → 1,800 W peak, 1,440 W continuous):** Until a licensed electrician installs a dedicated 240V Level 2 EV charger later, Maya plugs her EV's portable Level 1 cordset into a garage outlet. By design, UL-listed Level 1 EVSEs cap draw at **12.0 A × 120 V = 1,440 W**—sitting *right* on the NEC 80% continuous limit. When her partner flips on a `600 W` shop vac on the same garage circuit, total load jumps to **2,040 W (17.00 A)** and trips the breaker instantly. Now they know: never run power tools on that outlet while Level 1 charging—and she budgets for a licensed electrician to pull a permitted 240V circuit next year.
+- **Kitchen Countertop Circuit (20A / 120V → 2,400 W peak, 1,920 W continuous):** Running her `1,200 W` microwave, `900 W` toaster, and `150 W` coffee warmer together draws **2,250 W (18.75 A)**—fine for two minutes of toast, though already above the 1,920 W continuous ceiling. Adding a `1,000 W` electric kettle on that same circuit spikes load to **3,250 W (27.08 A)**—135% of the rating—and trips the 20A breaker within a minute or two. Solution: move the kettle across the counter onto the second dedicated 20A kitchen circuit she just identified on her map.
+- **Garage Circuit (15A / 120V → 1,800 W peak, 1,440 W continuous):** Until a licensed electrician installs a dedicated 240V Level 2 EV charger later, Maya plugs her EV's portable Level 1 cordset into a garage outlet. By design, UL-listed Level 1 EVSEs cap draw at **12.0 A × 120 V = 1,440 W**—sitting *right* on the NEC 80% continuous limit. When her partner flips on a `600 W` shop vac on the same garage circuit, total load jumps to **2,040 W (17.00 A)**—113% of the rating—and after several minutes of vacuuming the breaker trips (a small overload like this can take a while, which is exactly why it's easy to ignore). Now they know: never run power tools on that outlet while Level 1 charging—and she budgets for a licensed electrician to pull a permitted 240V circuit next year.
 
 ### 26. Month 3: Weekend Home Wins — Toilet Rebuild & Live-Dead-Live GFCI Swap
 
@@ -793,7 +793,7 @@ Maya's compact gas sedan hits 5,500 miles since its last oil change—right on t
 1. **Safety Setup:** After a 4-minute warm-up on her flat concrete driveway, she sets the parking brake, drops heavy rubber **wheel chocks** tightly behind both rear tires, lifts the front center jacking crossmember with her floor jack, lowers the car solidly onto **3-ton mechanical jack stands** under both front pinch welds, leaves the jack lightly touching as backup, and gives the fender a firm shake test.
 2. **Clean Drain & Filter Swap:** She cracks the top oil cap, removes the `14 mm` drain plug cleanly into her 10-quart drain pan, removes the old spin-on filter, and *checks the old filter face*—rubber gasket intact! She oils the new filter gasket, threads it on hand-tight + 3/4 turn, puts the **new crush washer** onto the drain plug, threads the plug all the way in by hand, and torques it to the factory **27 lb-ft** with her click torque wrench.
 3. **Refill, Verify & Recycle:** She pours in 4.4 quarts of fresh `0W-20`, starts the engine (oil pressure light vanishes in 1.5 seconds!), checks underneath with a headlamp for zero drips, lowers the car, waits 5 minutes, and confirms the dipstick reads right at `FULL`. Next morning, she drops the jug of used oil into the free recycling tank at the neighborhood auto parts store.
-4. **Ten-Minute Bonus Check:** While the hood is open, she unclips the engine airbox, swaps the dusty engine air filter (\$18), drops the glove box to swap the pollen-packed cabin air filter (\$15, arrow pointing down toward the blower), snaps on new front wiper blades (\$35)—**\$68 total** vs. \$195 at the dealer! Finally, she checks all four tires cold with her digital gauge (setting them to the door-jamb placard `33 PSI`), verifies `6/32"` tread across the grooves (plenty above `4/32"` wet threshold), and reads `DOT ... 3823` (under 3 years old—healthy).
+4. **Ten-Minute Bonus Check:** While the hood is open, she unclips the engine airbox, swaps the dusty engine air filter (\$18), drops the glove box to swap the pollen-packed cabin air filter (\$15, arrow pointing down toward the blower), snaps on new front wiper blades (\$35)—**\$68 total** vs. \$195 at the dealer! Finally, she checks all four tires cold with her digital gauge (setting them to the door-jamb placard `33 PSI`), verifies `6/32"` tread across the grooves (plenty above `4/32"` wet threshold), and reads `DOT ... 3823` (made in week 38 of 2023—just over 3 years old, healthy).
 
 ### 28. Month 7: Seasonal EV Checkup — Tires, Friction Brakes, 12V Battery & Cost Audit
 
@@ -1245,8 +1245,8 @@ VEHICLE 1 (ICE / HYBRID / EV)
 
 ### Companion Guides in the "Pro Enough" Series
 
-- **The "Pro Enough" Guide to Being a First-Time Home Buyer** — Inspecting houses, evaluating roof/panel/plumbing age before closing, and budgeting reserves.
-- **The "Pro Enough" Guide to Personal Finance** — Building an emergency fund and sinking funds so a \$1,650 water heater or \$960 EV tire set never goes on a credit card.
+- **The "Pro Enough" First-Time Home Buyer's Guide** — Inspecting houses, evaluating roof/panel/plumbing age before closing, and budgeting reserves.
+- **The "Pro Enough" Guide to Personal Finance & Wealth Building** — Building an emergency fund and sinking funds so a \$1,650 water heater or \$960 EV tire set never goes on a credit card.
 
 ---
 
